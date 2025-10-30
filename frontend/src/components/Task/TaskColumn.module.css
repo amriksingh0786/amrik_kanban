@@ -1,28 +1,50 @@
 .taskColumn {
   display: flex;
   flex-direction: column;
-  background-color: var(--color-background-secondary);
-  border-radius: var(--radius-lg);
-  padding: var(--spacing-md);
+  background-color: transparent;
+  padding: 0;
   min-height: 500px;
   flex: 1;
-  min-width: 0; /* Prevent flex item overflow */
+  min-width: 280px;
+  max-width: 400px;
 }
 
 .columnHeader {
-  margin-bottom: var(--spacing-md);
-  padding-bottom: var(--spacing-sm);
-  border-bottom: 2px solid var(--color-border);
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: 0;
+  border-bottom: none;
 }
 
 .columnTitle {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  font-size: var(--font-size-lg);
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-sm);
   font-weight: var(--font-weight-semibold);
-  color: var(--color-text-primary);
+  color: var(--color-text-secondary);
   margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 2.4px;
+}
+
+.statusDot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.dot-TODO {
+  background-color: #49C4E5;
+}
+
+.dot-IN_PROGRESS {
+  background-color: #8471F2;
+}
+
+.dot-DONE {
+  background-color: #67E2AE;
 }
 
 .taskCount {

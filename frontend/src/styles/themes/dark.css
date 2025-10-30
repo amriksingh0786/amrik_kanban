@@ -1,29 +1,29 @@
-/* Dark Theme - Carefully crafted dark colors with proper contrast ratios for WCAG AA compliance */
+/* Dark Theme - Carefully crafted dark colors matching Kanban design */
 [data-theme='dark'] {
-  /* Primary Colors - Slightly lighter for better visibility on dark background */
-  --color-primary: #4da6ff;
-  --color-primary-dark: #1a8fff;
-  --color-primary-light: #80bfff;
+  /* Primary Colors - Purple accent from the design */
+  --color-primary: #635FC7;
+  --color-primary-dark: #5850c7;
+  --color-primary-light: rgba(99, 95, 199, 0.1);
 
-  /* Status Colors - Adjusted for dark backgrounds */
-  --color-success: #48d597;
-  --color-warning: #ffd666;
-  --color-danger: #ff7875;
-  --color-info: #5cdbd3;
+  /* Status Colors - Matching the Kanban design */
+  --color-success: #67E2AE;
+  --color-warning: #FFD666;
+  --color-danger: #EA5555;
+  --color-info: #49C4E5;
 
   /* Text Colors - High contrast for readability */
-  --color-text-primary: #e8e8e8;
-  --color-text-secondary: #a0a0a0;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #828FA3;
   --color-text-light: #6c6c6c;
 
-  /* Background Colors - Dark grays with proper depth */
-  --color-background: #1a1a1a;
-  --color-background-secondary: #242424;
-  --color-background-tertiary: #2e2e2e;
+  /* Background Colors - Darker backgrounds matching the design */
+  --color-background: #20212C;
+  --color-background-secondary: #2B2C37;
+  --color-background-tertiary: #3E3F4E;
 
-  /* Border Colors - Subtle borders that don't overpower */
-  --color-border: #3a3a3a;
-  --color-border-light: #2e2e2e;
+  /* Border Colors - Subtle borders */
+  --color-border: #3E3F4E;
+  --color-border-light: #3E3F4E;
 
   /* Shadows - Darker, more pronounced shadows for depth in dark mode */
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);

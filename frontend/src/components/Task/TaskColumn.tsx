@@ -81,10 +81,8 @@ export const TaskColumn: React.FC<TaskColumnProps> = ({
     >
       <header className={styles.columnHeader}>
         <h2 className={styles.columnTitle}>
-          {statusName}
-          <span className={styles.taskCount} aria-label={`${taskCount} tasks`}>
-            {taskCount}
-          </span>
+          <span className={`${styles.statusDot} ${styles[`dot-${status}`]}`} />
+          {statusName} ({taskCount})
         </h2>
       </header>
 

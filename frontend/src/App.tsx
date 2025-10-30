@@ -3,7 +3,8 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { ThemeProvider } from './context/ThemeContext';
 import { BoardProvider } from './context/BoardContext';
 import { TaskProvider } from './context/TaskContext';
-import Dashboard from './pages/Dashboard';
+import { MainLayout } from './components/layout/MainLayout';
+import BoardRedirect from './pages/BoardRedirect';
 import BoardView from './pages/BoardView';
 
 const App: React.FC = () => {
@@ -12,11 +13,14 @@ const App: React.FC = () => {
       <ThemeProvider>
         <BoardProvider>
           <TaskProvider>
-            <Routes>
-              <Route path="/" element={<Dashboard />} />
-              <Route path="/boards/:boardId" element={<BoardView />} />
-              <Route path="*" element={<Navigate to="/" replace />} />
-            </Routes>
+            <MainLayout>
+              <Routes>
+                <Route path="/" element={<BoardRedirect />} />
+                <Route path="/boards" element={<BoardRedirect />} />
+                <Route path="/boards/:boardId" element={<BoardView />} />
+                <Route path="*" element={<Navigate to="/" replace />} />
+              </Routes>
+            </MainLayout>
           </TaskProvider>
         </BoardProvider>
       </ThemeProvider>

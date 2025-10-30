@@ -8,7 +8,7 @@ import TaskColumn from '../components/Task/TaskColumn';
 import CreateTaskForm from '../components/Task/CreateTaskForm';
 import EditTaskModal from '../components/Task/EditTaskModal';
 import { Header, Container } from '../components/layout';
-import { Button, ThemeToggle } from '../components/common';
+import { Button } from '../components/common';
 import styles from './BoardView.module.css';
 
 export const BoardView: React.FC = () => {
@@ -211,28 +211,7 @@ export const BoardView: React.FC = () => {
 
   return (
     <div className={styles.boardView}>
-      <div className={styles.headerTop}>
-        <Button
-          variant="secondary"
-          size="sm"
-          onClick={() => navigate('/')}
-          aria-label="Go back to dashboard"
-        >
-          ← Back
-        </Button>
-        <Button
-          variant="secondary"
-          size="sm"
-          onClick={handleRefresh}
-          aria-label="Refresh tasks"
-          disabled={loading}
-        >
-          {loading ? 'Loading...' : 'Refresh'}
-        </Button>
-      </div>
-
       <Header title={boardName}>
-        <ThemeToggle />
         {!showCreateForm && (
           <Button
             variant="primary"
@@ -240,7 +219,7 @@ export const BoardView: React.FC = () => {
             onClick={() => setShowCreateForm(true)}
             aria-label="Create new task"
           >
-            + New Task
+            + Add New Task
           </Button>
         )}
       </Header>

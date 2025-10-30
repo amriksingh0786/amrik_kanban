@@ -1,16 +1,6 @@
 .boardView {
   min-height: 100vh;
-  background-color: var(--color-background-secondary);
-}
-
-.headerTop {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: var(--spacing-md) var(--spacing-lg);
-  gap: var(--spacing-sm);
   background-color: var(--color-background);
-  border-bottom: 1px solid var(--color-border-light);
 }
 
 .errorBanner {
@@ -41,10 +31,11 @@
 }
 
 .columns {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--spacing-lg);
-  margin-top: var(--spacing-lg);
+  display: flex;
+  gap: var(--spacing-xl);
+  padding: var(--spacing-xl);
+  overflow-x: auto;
+  min-height: calc(100vh - 100px);
 }
 
 /* Responsive Design */
