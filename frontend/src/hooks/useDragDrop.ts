@@ -40,13 +40,32 @@ export const useDragDrop = (): UseDragDropReturn => {
     e.dataTransfer.effectAllowed = 'move';
     e.dataTransfer.setData('text/plain', task.id);
 
-    // Set drag image opacity
+    // Create a proper drag image with correct dimensions
     if (e.dataTransfer.setDragImage && e.currentTarget instanceof HTMLElement) {
-      const dragImage = e.currentTarget.cloneNode(true) as HTMLElement;
-      dragImage.style.opacity = '0.5';
+      const original = e.currentTarget;
+      const dragImage = original.cloneNode(true) as HTMLElement;
+
+      // Copy dimensions and styles from original
+      const rect = original.getBoundingClientRect();
+      dragImage.style.position = 'absolute';
+      dragImage.style.top = '-9999px';
+      dragImage.style.left = '-9999px';
+      dragImage.style.width = `${rect.width}px`;
+      dragImage.style.height = `${rect.height}px`;
+      dragImage.style.opacity = '0.8';
+      dragImage.style.pointerEvents = 'none';
+
       document.body.appendChild(dragImage);
-      e.dataTransfer.setDragImage(dragImage, 0, 0);
-      setTimeout(() => document.body.removeChild(dragImage), 0);
+
+      // Set the drag image with proper offset (center of card)
+      e.dataTransfer.setDragImage(dragImage, rect.width / 2, rect.height / 2);
+
+      // Clean up after a short delay
+      setTimeout(() => {
+        if (document.body.contains(dragImage)) {
+          document.body.removeChild(dragImage);
+        }
+      }, 0);
     }
 
     setState({

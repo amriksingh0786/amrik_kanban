@@ -4,6 +4,8 @@
   transition:
     opacity 0.2s ease,
     transform 0.2s ease;
+  min-height: auto;
+  max-height: fit-content;
 }
 
 .taskCard:active {
@@ -13,6 +15,9 @@
 .taskCard.dragging {
   opacity: 0.5;
   cursor: grabbing;
+  height: auto !important;
+  min-height: auto !important;
+  max-height: none !important;
 }
 
 .taskCard.draggedOver {

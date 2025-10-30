@@ -33,26 +33,7 @@ body {
 
 /* CSS Custom Properties (Design Tokens) */
 :root {
-  /* Colors */
-  --color-primary: #007bff;
-  --color-primary-dark: #0056b3;
-  --color-primary-light: #4da6ff;
-
-  --color-success: #28a745;
-  --color-warning: #ffc107;
-  --color-danger: #dc3545;
-  --color-info: #17a2b8;
-
-  --color-text-primary: #212529;
-  --color-text-secondary: #6c757d;
-  --color-text-light: #adb5bd;
-
-  --color-background: #ffffff;
-  --color-background-secondary: #f8f9fa;
-  --color-background-tertiary: #e9ecef;
-
-  --color-border: #dee2e6;
-  --color-border-light: #e9ecef;
+  /* Non-color tokens that are theme-independent */
 
   /* Spacing */
   --spacing-xs: 0.25rem; /* 4px */

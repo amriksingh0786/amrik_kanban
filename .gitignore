@@ -38,7 +38,7 @@ yarn-error.log*
 # Specify framework generated files
 .specify/memory/
 .specify/templates/
-
+.specify/*
 # Serena project files
 .serena/
 
