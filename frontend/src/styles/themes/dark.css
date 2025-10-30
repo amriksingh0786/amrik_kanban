@@ -1,0 +1,56 @@
+/* Dark Theme - Carefully crafted dark colors with proper contrast ratios for WCAG AA compliance */
+[data-theme='dark'] {
+  /* Primary Colors - Slightly lighter for better visibility on dark background */
+  --color-primary: #4da6ff;
+  --color-primary-dark: #1a8fff;
+  --color-primary-light: #80bfff;
+
+  /* Status Colors - Adjusted for dark backgrounds */
+  --color-success: #48d597;
+  --color-warning: #ffd666;
+  --color-danger: #ff7875;
+  --color-info: #5cdbd3;
+
+  /* Text Colors - High contrast for readability */
+  --color-text-primary: #e8e8e8;
+  --color-text-secondary: #a0a0a0;
+  --color-text-light: #6c6c6c;
+
+  /* Background Colors - Dark grays with proper depth */
+  --color-background: #1a1a1a;
+  --color-background-secondary: #242424;
+  --color-background-tertiary: #2e2e2e;
+
+  /* Border Colors - Subtle borders that don't overpower */
+  --color-border: #3a3a3a;
+  --color-border-light: #2e2e2e;
+
+  /* Shadows - Darker, more pronounced shadows for depth in dark mode */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.6);
+
+  /* Scrollbar - Styled for dark theme */
+  --scrollbar-track: var(--color-background-secondary);
+  --scrollbar-thumb: var(--color-border);
+  --scrollbar-thumb-hover: var(--color-text-secondary);
+
+  /* Focus and Selection */
+  --focus-ring-color: var(--color-primary);
+  --selection-bg: var(--color-primary);
+  --selection-text: #1a1a1a;
+}
+
+/* Ensure smooth transitions when theme changes */
+[data-theme='dark'] * {
+  transition:
+    background-color 200ms ease-in-out,
+    border-color 200ms ease-in-out,
+    color 200ms ease-in-out;
+}
+
+/* Override specific elements that shouldn't transition */
+[data-theme='dark'] *:is(button, input, select, textarea):focus {
+  transition: none;
+}
